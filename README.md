@@ -1,4 +1,4 @@
-# helping_lowly_windows_understand_noble_mac_zips
+# helping-lowly-windows-understand-noble-mac-zips
 
 [English](#english)
 
@@ -19,7 +19,7 @@
 개인이 만든 앱이라 Apple 공증을 받지 않았습니다. 그래서 처음 열면 "열 수 없습니다" 또는 "확인할 수 없습니다"라는 경고가 뜹니다.
 
 - **시스템 설정 → 개인정보 보호 및 보안**으로 가서, 아래쪽 이 앱 이름 옆의 **그래도 열기**를 누릅니다.
-- 또는 터미널에서: `xattr -dr com.apple.quarantine /Applications/helping_lowly_windows_understand_noble_mac_zips.app`
+- 또는 터미널에서: `xattr -dr com.apple.quarantine /Applications/helping-lowly-windows-understand-noble-mac-zips.app`
 
 ### 우클릭 메뉴에 안 보이면
 
@@ -58,8 +58,8 @@ Finder의 "압축"이 만든 zip에는 윈도우와 안 맞는 점이 세 가지
 Xcode 없이 Command Line Tools(`xcode-select --install`)만 있으면 됩니다.
 
 ```sh
-git clone https://github.com/tansan7271/helping_lowly_windows_understand_noble_mac_zips.git
-cd helping_lowly_windows_understand_noble_mac_zips
+git clone https://github.com/tansan7271/helping-lowly-windows-understand-noble-mac-zips.git
+cd helping-lowly-windows-understand-noble-mac-zips
 ./build.sh install   # 빌드해서 /Applications에 넣고 한 번 엽니다
 ```
 

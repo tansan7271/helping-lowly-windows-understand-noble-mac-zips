@@ -7,7 +7,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-NAME="helping_lowly_windows_understand_noble_mac_zips"
+NAME="helping-lowly-windows-understand-noble-mac-zips"
 APP="build/$NAME.app"
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" build/obj
